@@ -1,5 +1,7 @@
 # Machine_Slot
 
+> Browser slot machine game built with vanilla JavaScript, HTML and CSS. Play it at https://skorpion02.github.io/Machine_Slot/
+
 ![GitHub Repo stars](https://img.shields.io/github/stars/Skorpion02/Machine_Slot?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/Skorpion02/Machine_Slot?style=social)
 ![GitHub issues](https://img.shields.io/github/issues/Skorpion02/Machine_Slot)
@@ -10,17 +12,16 @@
 
 ## 🎰 Machine_Slot
 
-**Machine_Slot** is a project focused on simulating slot machine mechanics, ideal for educational, entertainment, or prototyping purposes.  
-This repository is crafted to be clear, modular, and easy to adapt for various slot machine simulations.
+**Machine_Slot** is a browser slot machine game built with HTML, CSS and vanilla JavaScript: insert coins, pull the lever and win coins by matching symbols.
 
 ---
 
 ## ✨ Features
 
-- 🎲 Simulates slot machine spins and outcomes
-- 🧩 Modular and customizable code
-- ⚡ Fast, lightweight, and easy to understand
-- 📦 Ready to extend for new features
+- 🎲 Three reels with 10 symbols (fruits, vegetables and a dollar coin)
+- 🪙 Insert coins, pull the lever (1 coin per spin) and cash out with **Salir**
+- 🏆 Prizes: 2 equal +2, 3 equal +5, 1 dollar +1, 1 dollar + 2 equal +3, 2 dollars +4, 3 dollars +10
+- 📜 Move history panel
 
 ---
 
@@ -32,9 +33,8 @@ This repository is crafted to be clear, modular, and easy to adapt for various s
    cd Machine_Slot
    ```
 
-2. **Explore the code**
-   - All source code and configuration are easy to navigate.
-   - No additional setup is required; just run or modify as needed.
+2. **Play**
+   - Open `index.html` in your browser, or play the live demo: https://skorpion02.github.io/Machine_Slot/
 
 ---
 
@@ -67,7 +67,7 @@ Feel free to open an issue or a pull request.
 
 ## 📬 Contact
 
-For questions or feedback, open an issue or reach out via [your GitHub profile](https://github.com/Skorpion02).
+For questions or feedback, open an issue or reach out via [Skorpion02](https://github.com/Skorpion02).
 
 ---
 
